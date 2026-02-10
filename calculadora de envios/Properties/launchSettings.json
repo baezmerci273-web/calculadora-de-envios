@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "calculadora de envios": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
